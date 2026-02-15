@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function pattern2(n = 5) {
+            let out = "";
+            for (let i = 1; i <= n; i++) {
+                for (let j = 1; j <= i; j++) {
+                    out += (i + j) % 2 === 0 ? "1 " : "0 ";
+                }
+                out += "\n";
+            }
+            return out;
+        }
+        console.log("Pattern 2:\n" + pattern2());
+        document.write("<pre>Pattern 2:\n" + pattern2() + "</pre>");
+    </script>
+</body>
+
+</html>

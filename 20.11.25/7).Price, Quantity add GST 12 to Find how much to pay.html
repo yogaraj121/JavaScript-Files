@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Price, Quantity add GST 12% to Find how much to pay</title>
+</head>
+<body>
+    <script>
+        var price = parseFloat(prompt("Enter the price of the item:"));
+        var quantity = parseInt(prompt("Enter the quantity of the item:"));
+        var gstRate = 0.12;
+
+        var totalPrice = price * quantity;
+        var gstAmount = totalPrice * gstRate;
+        var amountToPay = totalPrice + gstAmount;
+
+        document.write("Price per item: ₹" + price.toFixed(2) + "<br>");
+        document.write("Quantity: " + quantity + "<br>");
+        document.write("Total Price (before GST): ₹" + totalPrice.toFixed(2) + "<br>");
+        document.write("GST Amount (12%): ₹" + gstAmount.toFixed(2) + "<br>");
+        document.write("Total Amount to Pay: ₹" + amountToPay.toFixed(2));
+    </script>
+    
+</body>
+</html>

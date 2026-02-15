@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const multiplyThreeNumbers = (a, b, c) => a * b * c;
+
+        const num1 = parseFloat(prompt("Enter the first number:"));
+        const num2 = parseFloat(prompt("Enter the second number:"));
+        const num3 = parseFloat(prompt("Enter the third number:"));
+
+        const product = multiplyThreeNumbers(num1, num2, num3);
+        document.write("The product of " + num1 + ", " + num2 + ", and " + num3 + " is " + product + ".");
+    </script>
+</body>
+</html>

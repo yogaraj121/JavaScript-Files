@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // let hoisting – exists in TDZ, so this is ReferenceError if uncommented
+        /*
+        console.log(s); // ReferenceError: Cannot access 's' before initialization
+        let s = 10;
+        */
+
+        // const hoisting – same behaviour as let
+        /*
+        console.log(t); // ReferenceError
+        const t = 10;
+        */
+
+        // var hoisting – declaration is hoisted, initialized with undefined
+        console.log("hoisted var u:", u); // hoisted var u: undefined
+        var u = 34;
+        console.log("after assign var u:", u); // after assign var u: 34
+    </script>
+</body>
+
+</html>

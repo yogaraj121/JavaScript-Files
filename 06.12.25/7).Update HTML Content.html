@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docuemnt</title>
+</head>
+<body>
+    <div id="content"></div>
+    <button onclick="updateContent()">Update Content</button>
+
+    <script>
+        function updateContent() {
+            const contentDiv = document.getElementById('content');
+            contentDiv.innerHTML = '<h2>New Heading</h2><p>New paragraph</p>';
+        }
+    </script>
+</body>
+</html>

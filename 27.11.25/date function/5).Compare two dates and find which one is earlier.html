@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numbers = [12, 45, 67, 89, 24, 36, 49, 50, 73, 88];
+        let evenCount = 0;
+        let oddCount = 0;
+
+        for (let i = 0; i < numbers.length; i++) {
+            if (numbers[i] % 2 === 0) {
+                evenCount++;
+            } else {
+                oddCount++;
+            }
+        }
+
+        document.write("Count of Even numbers: " + evenCount + "<br>");
+        document.write("Count of Odd numbers: " + oddCount);
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function findGreaterNumber(num1, num2) {
+            return num1 > num2 ? num1 : num2;
+        }
+
+        const number1 = parseFloat(prompt("Enter the first number:"));
+        const number2 = parseFloat(prompt("Enter the second number:"));
+        const greaterNumber = findGreaterNumber(number1, number2);
+
+        document.write("The greater number between " + number1 + " and " + number2 + " is " + greaterNumber + ".");
+    </script>
+</body>
+</html>

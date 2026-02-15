@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Count how many times each character appears in a string.</title>
+</head>
+<body>
+    <script>
+        function countCharacterOccurrences(str) {
+            const charCount = {};
+            for (let char of str) {
+                charCount[char] = (charCount[char] || 0) + 1;
+            }
+            return charCount;
+        }
+
+        // Example usage:
+        const inputString = "hello world";
+        const characterOccurrences = countCharacterOccurrences(inputString);
+        console.log(`Character occurrences in "${inputString}":`, characterOccurrences);
+    </script>
+</body>
+</html>

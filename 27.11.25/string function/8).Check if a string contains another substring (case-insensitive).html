@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function containsSubstring(mainString, substring) {
+            return mainString.toLowerCase().includes(substring.toLowerCase());
+        }
+
+        // Example usage:
+        const mainStr = "Hello World!";
+        const subStr = "world";
+        const result = containsSubstring(mainStr, subStr);
+        console.log(`Does the main string contain the substring? ${result}`);
+    </script>
+</body>
+</html>

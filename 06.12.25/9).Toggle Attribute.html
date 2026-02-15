@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="toggleBtn">Toggle Message</button>
+    <p id="message">This is a toggleable message.</p>
+
+    <script>
+        const toggleBtn = document.getElementById('toggleBtn');
+        const message = document.getElementById('message');
+
+        toggleBtn.addEventListener('click', () => {
+            if (message.style.display === 'none') {
+                message.style.display = 'block';
+            } else {
+                message.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>

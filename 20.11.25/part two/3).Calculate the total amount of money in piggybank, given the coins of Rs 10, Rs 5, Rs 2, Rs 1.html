@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculate the total amount of money in piggybank, given the coins of Rs 10, Rs 5, Rs 2, Rs 1</title>
+</head>
+<body>
+    <script>
+        var numRs10 = parseInt(prompt("Enter the number of Rs 10 coins:"));
+        var numRs5 = parseInt(prompt("Enter the number of Rs 5 coins:"));
+        var numRs2 = parseInt(prompt("Enter the number of Rs 2 coins:"));
+        var numRs1 = parseInt(prompt("Enter the number of Rs 1 coins:"));
+
+        var totalAmount = (numRs10 * 10) + (numRs5 * 5) + (numRs2 * 2) + (numRs1 * 1);
+
+        document.write("Total amount in piggybank: Rs " + totalAmount);
+    </script>
+    
+</body>
+</html>

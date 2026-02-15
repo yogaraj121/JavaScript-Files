@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program to find the given username and mail id valid</title>
+</head>
+<body>
+    <script>
+        var username = prompt("Enter your username:");
+        var email = prompt("Enter your email ID:");
+        var usernamePattern = /^[a-zA-Z0-9_]{3,15}$/; // Alphanumeric and underscores, 3-15 characters
+        var emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/; // Basic email pattern
+
+        var isUsernameValid = usernamePattern.test(username);
+        var isEmailValid = emailPattern.test(email);
+
+        if (isUsernameValid) {
+            document.write("Username is valid.<br>");
+        } else {
+            document.write("Invalid username. It should be 3-15 characters long and can contain letters, numbers, and underscores only.<br>");
+        }
+
+        if (isEmailValid) {
+            document.write("Email ID is valid.");
+        } else {
+            document.write("Invalid email ID. Please enter a valid email format.");
+        }
+    </script>
+    
+</body>
+</html>

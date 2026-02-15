@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const arr = [];
+        const size = parseInt(prompt("Enter the size of the array:"));
+        for (let i = 0; i < size; i++) {
+            const element = parseFloat(prompt(`Enter element ${i + 1}:`));
+            arr.push(element);
+        }
+        const maxNum = Math.max(...arr);
+        const minNum = Math.min(...arr);
+        document.write("Maximum number in the array: " + maxNum + "<br>");
+        document.write("Minimum number in the array: " + minNum);
+    </script>
+</body>
+</html>

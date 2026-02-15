@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program to read any date and display the day as number in the word.</title>
+</head>
+<body>
+    <script>
+        var day = parseInt(prompt("Enter a day number (1-31):"));
+        var dayNumber = ((day - 1) % 7) + 1; // Map day to a number between 1 and 7
+        var dayName;
+        
+        switch (dayNumber) {
+            case 1:
+                dayName = "Sunday";
+                break;
+            case 2:
+                dayName = "Monday";
+                break;
+            case 3:
+                dayName = "Tuesday";
+                break;
+            case 4:
+                dayName = "Wednesday";
+                break;
+            case 5:
+                dayName = "Thursday";
+                break;
+            case 6:
+                dayName = "Friday";
+                break;
+            case 7:
+                dayName = "Saturday";
+                break;
+            default:
+                dayName = "Invalid day number!";
+            }
+     </script>
+
+
+    
+</body>
+</html>

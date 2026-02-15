@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create a 3 blogs with image. Write JavaScript function to make the zoom the image when hover the image and make normal when move out the image.</title>
+</head>
+<body>
+    <script>
+        function zoomIn(x){
+            x.style.transform="scale(1.5)";
+            x.style.transition="transform 0.5s";
+        }
+        function zoomOut(x){
+            x.style.transform="scale(1)";
+            x.style.transition="transform 0.5s";
+        }
+    </script>
+    <div>
+        <h2>Blog 1</h2>
+        <img src="./571729055_17867502720470363_2544374758015947504_n.webp.jpg" alt="Blog Image 1" onmouseover="zoomIn(this)" onmouseout="zoomOut(this)" style="height: 150px; width: 150px;">
+        <p>This is the first blog post.</p>
+    </div>
+    <div>
+        <h2>Blog 2</h2>
+        <img src="./572115669_17867502738470363_2503081038423325421_n.webp.jpg" alt="Blog Image 2" onmouseover="zoomIn(this)" onmouseout="zoomOut(this)" style="height: 150px; width: 150px;">
+        <p>This is the second blog post.</p>
+    </div>
+    <div>
+        <h2>Blog 3</h2>
+        <img src="./572125215_17867502774470363_4178697825401631222_n.webp.jpg" alt="Blog Image 3" onmouseover="zoomIn(this)" onmouseout="zoomOut(this)" style="height: 150px; width: 150px;">
+        <p>This is the third blog post.</p>
+    </div>
+</body>
+</html>

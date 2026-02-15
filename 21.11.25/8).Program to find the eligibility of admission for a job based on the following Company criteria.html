@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program to find the eligibility of admission for a job based on the following Company criteria</title>
+</head>
+<body>
+    <script>
+        var aptitude = parseFloat(prompt("Enter marks in Aptitude (out of 100):"));
+        var gd = parseFloat(prompt("Enter marks in GD (out of 100):"));
+        var technical = parseFloat(prompt("Enter marks in Technical (out of 100):"));
+        var hr = parseFloat(prompt("Enter marks in HR (out of 100):"));
+
+        if (aptitude >= 85 && gd >= 90 && technical >= 80 && hr >= 95) {
+            document.write("Congratulations! You are eligible for admission to the job.");
+        } else {
+            document.write("Sorry, you are not eligible for admission to the job.");
+        }
+    </script>
+    
+</body>
+</html>

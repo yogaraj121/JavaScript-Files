@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function sumArray(numbers) {
+            let total = 0;
+            for (let i = 0; i < numbers.length; i++) {
+                total += numbers[i];
+            }
+            return total;
+        }
+
+        const numbers = [1, 2, 3, 4, 5];
+        const sum = sumArray(numbers);
+        document.write("The sum of the array is: " + sum);
+    </script>
+</body>
+</html>

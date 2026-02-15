@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Styled Form Validation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #020024;
+            background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 34%, rgba(0, 212, 255, 1) 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            width: 350px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .gender-wrapper {
+            margin-bottom: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #3F5EFB;
+background: radial-gradient(circle, rgba(63, 94, 251, 1) 24%, rgba(63, 94, 251, 1) 24%, rgba(194, 169, 174, 1) 63%);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #45a049;
+        }
+
+        #errorMsg {
+            color: red;
+            font-weight: bold;
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Registration Form</h2>
+
+        <form id="myForm" onsubmit="return validateForm()">
+
+            <label>First Name:</label>
+            <input type="text" id="firstName">
+
+            <label>Last Name:</label>
+            <input type="text" id="lastName">
+
+            <label>Phone Number:</label>
+            <input type="text" id="phone">
+
+            <label>Email:</label>
+            <input type="text" id="email">
+
+            <label>Gender:</label>
+            <div class="gender-wrapper">
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+                <input type="radio" name="gender" value="Other"> Other
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <p id="errorMsg"></p>
+    </div>
+
+    <script>
+        function validateForm() {
+            let firstName = document.getElementById("firstName").value.trim();
+            let lastName = document.getElementById("lastName").value.trim();
+            let phone = document.getElementById("phone").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let gender = document.querySelector('input[name="gender"]:checked');
+            let error = document.getElementById("errorMsg");
+
+            error.textContent = "";
+
+            if (firstName === "") {
+                error.textContent = "First name is required.";
+                return false;
+            }
+
+            if (lastName === "") {
+                error.textContent = "Last name is required.";
+                return false;
+            }
+
+            let phonePattern = /^[0-9]{10}$/;
+            if (!phonePattern.test(phone)) {
+                error.textContent = "Phone number must be 10 digits.";
+                return false;
+            }
+
+            let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(email)) {
+                error.textContent = "Enter a valid email.";
+                return false;
+            }
+
+            if (!gender) {
+                error.textContent = "Please select your gender.";
+                return false;
+            }
+
+            alert("Form submitted successfully!");
+            return true;
+        }
+    </script>
+
+</body>
+
+</html>

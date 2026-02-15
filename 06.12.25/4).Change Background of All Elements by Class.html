@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <style>
+    .box {
+      width: 150px;
+      height: 100px;
+      border: 1px solid black;
+      margin: 10px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <h3>Change Background Using Button</h3>
+
+  <!-- Two div elements with class="box" -->
+  <div class="box">Box 1</div>
+  <div class="box">Box 2</div>
+
+  <!-- Button with onclick -->
+  <button onclick="changeBoxesColor()">Change Boxes to Light Blue</button>
+
+  <script>
+    function changeBoxesColor() {
+      // Get all elements with class="box"
+      const boxes = document.getElementsByClassName("box"); // HTMLCollection[web:16][web:24]
+
+      // Change background of each box when button is clicked
+      for (let i = 0; i < boxes.length; i++) {
+        boxes[i].style.backgroundColor = "lightblue";       // backgroundColor property[web:25]
+      }
+    }
+  </script>
+</body>
+</html>

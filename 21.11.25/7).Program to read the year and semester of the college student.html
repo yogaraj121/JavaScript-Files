@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program to read the year and semester of the college student
+
+And display the five Subjects based on their given year and semester.</title>
+</head>
+<body>
+    <script>
+        var year = parseInt(prompt("Enter your year (1-4):"));
+        var semester = parseInt(prompt("Enter your semester (1 or 2):"));
+        var subjects = [];
+
+        if (year === 1) {
+            if (semester === 1) {
+                subjects = ["Mathematics I", "Physics I", "Chemistry", "Introduction to Programming", "English I"];
+            } else if (semester === 2) {
+                subjects = ["Mathematics II", "Physics II", "Biology", "Data Structures", "English II"];
+            } else {
+                subjects = ["Invalid semester!"];
+            }
+        } else if (year === 2) {
+            if (semester === 1) {
+                subjects = ["Discrete Mathematics", "Computer Architecture", "Operating Systems", "Database Systems", "Technical Writing"];
+            } else if (semester === 2) {
+                subjects = ["Algorithms", "Software Engineering", "Computer Networks", "Web Development", "Probability and Statistics"];
+            } else {
+                subjects = ["Invalid semester!"];
+            }
+        } else if (year === 3) {
+            if (semester === 1) {
+                subjects = ["Artificial Intelligence", "Machine Learning", "Mobile App Development", "Cloud Computing", "Human-Computer Interaction"];
+            } else if (semester === 2) {
+                subjects = ["Cybersecurity", "Big Data Analytics", "Internet of Things", "Blockchain Technology", "Project Management"];
+            } else {
+                subjects = ["Invalid semester!"];
+            }
+        } else if (year === 4) {
+            if (semester === 1) {
+                subjects = ["Advanced Algorithms", "Distributed Systems", "Data Science", "Software Testing", "Ethics in Technology"];
+            } else if (semester === 2) {
+                subjects = ["Capstone Project", "Entrepreneurship in Tech", "Advanced Machine Learning", "Quantum Computing", "Research Methodologies"];
+            } else {
+                subjects = ["Invalid semester!"];
+            }
+        } else {
+            subjects = ["Invalid year!"];
+        }
+
+        document.write("Subjects for Year " + year + ", Semester " + semester + ":<br>");
+        for (var i = 0; i < subjects.length; i++) {
+            document.write((i + 1) + ". " + subjects[i] + "<br>");
+        }
+    </script>
+    
+</body>
+</html>

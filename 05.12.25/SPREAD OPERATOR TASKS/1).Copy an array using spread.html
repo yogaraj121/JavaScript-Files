@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const person = {
+            name: "Alice",
+            address: {
+                street: "123 Main St",
+                city: "Wonderland"
+            }
+        };
+
+        const { address: { street, city } } = person;
+
+        document.write("person: ", JSON.stringify(person), "<br>");
+        document.write("street: ", street, "<br>");
+        document.write("city: ", city, "<br>");
+    </script>
+</body>
+</html>

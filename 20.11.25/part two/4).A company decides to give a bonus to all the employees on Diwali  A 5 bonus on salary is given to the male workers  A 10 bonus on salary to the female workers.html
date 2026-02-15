@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A company decides to give a bonus to all the employees on Diwali</title>
+</head>
+<body>
+    <script>
+        var gender = prompt("Enter your gender (male/female):").toLowerCase();
+        var salary = parseFloat(prompt("Enter your salary:"));
+        var bonus = 0;
+
+        if (gender === "male") {
+            bonus = salary * 0.05;
+        } else if (gender === "female") {
+            bonus = salary * 0.10;
+        }
+
+        var totalSalary = salary + bonus;
+
+        document.write("Original Salary: Rs " + salary + "<br>");
+        document.write("Bonus: Rs " + bonus + "<br>");
+        document.write("Total Salary after bonus: Rs " + totalSalary);
+    </script>
+</body>
+</html>

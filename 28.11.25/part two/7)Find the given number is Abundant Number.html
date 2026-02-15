@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script></script>
+        function isAbundantNumber(num) {
+            let sum = 0;
+            for (let i = 1; i <= num / 2; i++) {
+                if (num % i === 0) {
+                    sum += i;
+                }
+            }
+            return sum > num;
+        }
+
+        const number = 18; // You can change this number to test other values
+        if (isAbundantNumber(number)) {
+            document.write(number + " is an abundant number.");
+        } else {
+            document.write(number + " is not an abundant number.");
+        }
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert the first letter of each word to uppercase.</title>
+</head>
+<body>
+    <script>
+        function capitalizeFirstLetterOfEachWord(str) {
+            const words = str.split(' ');
+            for (let i = 0; i < words.length; i++) {
+                if (words[i].length > 0) {
+                    words[i] = words[i][0].toUpperCase() + words[i].slice(1);
+                }
+            }
+            return words.join(' ');
+        }
+
+        // Example usage:
+        const inputString = "hello world! this is a test.";
+        const capitalizedString = capitalizeFirstLetterOfEachWord(inputString);
+        console.log(`Original string: "${inputString}"`);
+        console.log(`Capitalized string: "${capitalizedString}"`);
+    </script>
+</body>
+</html>

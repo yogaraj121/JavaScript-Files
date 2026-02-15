@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Image Attribute Changer - setAttribute Method</h2>
+    <img id="myImage" src="../images/mountain-2.jpg" alt="My Image" width="300" height="200">
+    <br><br>
+    <button onclick="changeImage()">Change Image</button>
+    <button onclick="resetImage()">Reset Image</button>
+
+    <script>
+        function changeImage() {
+            // Using setAttribute() to change the src attribute
+            const image = document.getElementById('myImage');
+            image.setAttribute('src', '../images/milky wat-portrait.jpg');
+        }
+
+        function resetImage() {
+            // Using setAttribute() to reset the src attribute
+            const image = document.getElementById('myImage');
+            image.setAttribute('src', '../images/mountain-2.jpg');
+        }
+    </script>
+</body>
+</html>

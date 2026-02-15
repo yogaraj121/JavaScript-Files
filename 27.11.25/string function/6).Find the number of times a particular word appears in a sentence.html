@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find the number of times a particular word appears in a sentence.</title>
+</head>
+<body>
+    <script>
+        function countWordOccurrences(sentence, word) {
+            const words = sentence.split(' ');
+            let count = 0;
+            for (let i = 0; i < words.length; i++) {
+                if (words[i] === word) {
+                    count++;
+                }
+            }
+            return count;
+        }
+
+        // Example usage:
+        const inputSentence = "This is a test. This test is only a test.";
+        const searchWord = "test";
+        const occurrenceCount = countWordOccurrences(inputSentence, searchWord);
+        console.log(`The word "${searchWord}" appears ${occurrenceCount} times in the sentence.`);
+    </script>
+</body>
+</html>

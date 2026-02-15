@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const principal = parseFloat(prompt("Enter the principal amount:"));
+        const rate = parseFloat(prompt("Enter the annual interest rate (in %):")) / 100;
+        const timesCompounded = parseInt(prompt("Enter the number of times interest is compounded per year:"));
+        const years = parseFloat(prompt("Enter the number of years:"));
+
+        const compoundInterest = principal * Math.pow((1 + rate / timesCompounded), timesCompounded * years);
+        document.write("Compound interest after " + years + " years: " + compoundInterest.toFixed(2));
+    </script>
+</body>
+</html>

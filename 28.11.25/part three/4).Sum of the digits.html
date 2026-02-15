@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function sumOfDigits(num) {
+            let sum = 0;
+            while (num > 0) {
+                let digit = num % 10;
+                sum += digit;
+                num = Math.floor(num / 10);
+            }
+            return sum;
+        }
+
+        const input = prompt("Enter a number to find the sum of its digits:");
+        const number = parseInt(input);
+        const result = sumOfDigits(number);
+
+        document.write("Sum of the digits of " + number + " is " + result + ".");
+    </script>
+</body>
+</html>

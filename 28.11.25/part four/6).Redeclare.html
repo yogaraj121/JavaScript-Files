@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // let redeclare - NOT allowed (gives SyntaxError if uncommented)
+
+        let x = 5;
+        let x_1 = 90;   // SyntaxError: Identifier 'x' has already been declared
+        console.log(x);
+
+
+        // const redeclare - NOT allowed (SyntaxError)
+
+        const y = 5;
+        const y_1 = 90; // SyntaxError
+        console.log(y);
+
+
+        // var redeclare - allowed, last value kept
+        var z = 5;
+        var z_1 = 90;
+        console.log("var redeclare:", z); // var redeclare: 90
+    </script>
+</body>
+
+</html>

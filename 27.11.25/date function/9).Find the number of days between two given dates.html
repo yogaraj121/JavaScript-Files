@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const date1 = new Date("2024-06-01");
+        const date2 = new Date("2024-06-15");
+
+        const timeDifference = Math.abs(date2 - date1);
+        const daysDifference = Math.ceil(timeDifference / (1000 * 60 * 60 * 24));
+
+        document.write("Number of days between the two dates: " + daysDifference);
+    </script>
+</body>
+</html>

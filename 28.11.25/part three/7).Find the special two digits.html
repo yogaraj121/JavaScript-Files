@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function findSpecialTwoDigits() {
+            for (let i = 10; i < 100; i++) {
+                let tens = Math.floor(i / 10);
+                let ones = i % 10;
+                let sum = tens + ones;
+                let product = tens * ones;
+                if (sum + product === i) {
+                    return i;
+                }
+            }
+            return null;
+        }
+
+        const specialNumber = findSpecialTwoDigits();
+        if (specialNumber !== null) {
+            document.write("The special two-digit number is: " + specialNumber);
+        } else {
+            document.write("No special two-digit number found.");
+        }
+    </script>
+    
+</body>
+</html>

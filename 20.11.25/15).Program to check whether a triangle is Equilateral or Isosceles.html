@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program to check whether a triangle is Equilateral or Isosceles</title>
+</head>
+<body>
+    <script>
+        var sideA = parseFloat(prompt("Enter length of side A:"));
+        var sideB = parseFloat(prompt("Enter length of side B:"));
+        var sideC = parseFloat(prompt("Enter length of side C:"));
+
+        if (sideA === sideB && sideB === sideC) {
+            document.write("The triangle is Equilateral.");
+        } else if (sideA === sideB || sideB === sideC || sideA === sideC) {
+            document.write("The triangle is Isosceles.");
+        } else {
+            document.write("The triangle is Scalene.");
+        }
+    </script>
+    
+</body>
+</html>

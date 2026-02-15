@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const person = { name: "Alice", age: 30 };
+        const updatedPerson = { ...person, city: "New York" };
+        document.write("Original person object:<br>");
+        document.write("Name: ", person.name, "<br>");
+        document.write("Age: ", person.age, "<br><br>");
+
+        document.write("Updated person object with new key:<br>");
+        document.write("Name: ", updatedPerson.name, "<br>");
+        document.write("Age: ", updatedPerson.age, "<br>");
+        document.write("City: ", updatedPerson.city, "<br>");
+    </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find the given number is Niven number  
+  - given number % Sum of Digits == 0  
+  - Ex: 126 => sum of digits 1 + 2 + 6 = 9  
+    126%% 9 == 0 (Condition true) => it is Niven Number</title>
+</head>
+<body>
+    <script>
+        function isNivenNumber(num) {
+            let sum = 0;
+            let temp = num;
+            while (temp > 0) {
+                sum += temp % 10;
+                temp = Math.floor(temp / 10);
+            }
+            return num % sum === 0;
+        }
+
+        const input = prompt("Enter a number to check if it is a Niven number:");
+        const number = parseInt(input);
+        const result = isNivenNumber(number);
+
+        if (result) {
+            document.write(number + " is a Niven number.");
+        } else {
+            document.write(number + " is not a Niven number.");
+        }
+    </script>
+</body>
+</html>

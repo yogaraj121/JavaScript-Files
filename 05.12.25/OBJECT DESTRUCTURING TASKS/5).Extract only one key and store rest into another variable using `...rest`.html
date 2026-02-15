@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documenttitle>
+</head>
+<body>
+    <script>
+        const person = { name: "Alice", age: 30, city: "New York", profession: "Engineer" };
+        const { name, ...rest } = person;
+        document.write("person: ", JSON.stringify(person), "<br>");
+        document.write("name: ", name, "<br>");
+        document.write("rest: ", JSON.stringify(rest), "<br>");
+    </script>
+</body>
+</html>

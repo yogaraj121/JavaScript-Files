@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let sum = 0;
+        for (let i = 0; i < 10; i++) {
+            const randomInt = Math.floor(Math.random() * 100) + 1; // Generate random integer between 1 and 100
+            sum += randomInt;
+            document.write("Random integer " + (i + 1) + ": " + randomInt + "<br>");
+        }
+        const average = sum / 10;
+        document.write("Average of 10 random integers: " + average);
+
+        ////2////
+        // Function to generate 10 random integers and calculate their average
+        function generateRandomIntegersAndCalculateAverage() {
+            const randomIntegers = [];
+            let sum = 0;
+
+            // Generate 10 random integers between 1 and 100
+            for (let i = 0; i < 10; i++) {
+                const randomInt = Math.floor(Math.random() * 100) + 1; // Random integer between 1 and 100
+                randomIntegers.push(randomInt);
+                sum += randomInt;
+            }
+
+            // Calculate the average
+            const average = sum / randomIntegers.length;
+
+            // Output the results
+            console.log("Random Integers: ", randomIntegers);
+            console.log("Average: ", average);
+        }
+
+        // Call the function
+        generateRandomIntegersAndCalculateAverage();
+
+    </script>
+</body>
+</html>

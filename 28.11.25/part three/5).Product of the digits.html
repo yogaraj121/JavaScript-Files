@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function productOfDigits(num) {
+            let product = 1;
+            while (num > 0) {
+                let digit = num % 10;
+                product *= digit;
+                num = Math.floor(num / 10);
+            }
+            return product;
+        }
+
+        const input = prompt("Enter a number to find the product of its digits:");
+        const number = parseInt(input);
+        const result = productOfDigits(number);
+
+        document.write("Product of the digits of " + number + " is " + result + ".");
+    </script>
+</body>
+</html>

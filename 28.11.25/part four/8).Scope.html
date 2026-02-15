@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // Block / local scope with let
+        if (true) {
+            let p = 34;
+            console.log("inside block let p:", p); // inside block let p: 34
+        }
+        // console.log(p); // ReferenceError: p is not defined
+
+        // Block scope with const
+        if (true) {
+            const q = 34;
+            console.log("inside block const q:", q); // inside block const q: 34
+        }
+        // console.log(q); // ReferenceError: q is not defined
+
+        // Global / function scope with var
+        if (true) {
+            var r = 34;
+            console.log("inside block var r:", r); // inside block var r: 34
+        }
+        console.log("outside block var r:", r);   // outside block var r: 34
+    </script>
+</body>
+
+</html>

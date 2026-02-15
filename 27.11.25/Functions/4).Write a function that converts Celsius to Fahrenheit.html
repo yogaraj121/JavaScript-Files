@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function celsiusToFahrenheit(celsius) {
+            return (celsius * 9/5) + 32;
+        }
+
+        const celsius = parseFloat(prompt("Enter temperature in Celsius:"));
+        const fahrenheit = celsiusToFahrenheit(celsius);
+        document.write(celsius + "°C is equal to " + fahrenheit + "°F.");
+    </script>
+</body>
+</html>

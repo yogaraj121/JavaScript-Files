@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rename destructured keys:  
+   `const product = {title: "Book", price: 200};`</title>
+</head>
+<body>
+    <script>
+        const product = {title: "Book", price: 200};
+        const {title: productTitle, price: productPrice} = product;
+        document.write("product: ", JSON.stringify(product), "<br>");
+        document.write("productTitle: ", productTitle, "<br>");
+        document.write("productPrice: ", productPrice, "<br>");
+    </script>
+</body>
+</html>

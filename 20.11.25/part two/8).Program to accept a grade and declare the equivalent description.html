@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program to accept a grade and declare the equivalent description.</title>
+</head>
+<body>
+    <script>
+        var grade = parseInt(prompt("Enter the total marks obtained (out of 500):"));
+
+        if (grade >= 450 && grade <= 500) {
+            document.write("You have received an A Grade.");
+        } else if (grade >= 400 && grade < 450) {
+            document.write("You have received a B Grade.");
+        } else if (grade >= 350 && grade < 400) {
+            document.write("You have received a C Grade.");
+        } else if (grade >= 300 && grade < 350) {
+            document.write("You have received a D Grade.");
+        } else if (grade >= 250 && grade < 300) {
+            document.write("You have received an E Grade.");
+        } else if (grade >= 0 && grade < 250) {
+            document.write("You have Failed.");
+        } else {
+            document.write("Invalid marks entered. Please enter a value between 0 and 500.");
+        }
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program to read A, B and C value from user. Make calculation according to C value</title>
+</head>
+<body>
+    <script>
+        var A = parseFloat(prompt("Enter value for A:"));
+        var B = parseFloat(prompt("Enter value for B:"));
+        var C = prompt("Enter value for C ('*', '/', or '+'):");
+        var result;
+
+        if (C === '*') {
+            result = A * B;
+            document.write("Result of A * B is: " + result);
+        } else if (C === '/') {
+            result = A / B;
+            document.write("Result of A / B is: " + result);
+        } else if (C === '+') {
+            result = A + B;
+            document.write("Result of A + B is: " + result);
+        } else {
+            document.write("Invalid value for C. Please enter '*', '/', or '+'.");
+        }
+    </script>
+    
+</body>
+</html>

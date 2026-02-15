@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const emp = {id: 1, name: "John"};
+        const {id, name, dept = "IT"} = emp;
+        document.write("emp: ", JSON.stringify(emp), "<br>");
+        document.write("id: ", id, "<br>");
+        document.write("name: ", name, "<br>");
+        document.write("dept: ", dept, "<br>");
+    </script>
+</body>
+</html>

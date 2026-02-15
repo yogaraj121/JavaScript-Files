@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Function to convert radians to degrees
+        function radiansToDegrees(radians) {
+            return radians * (180 / Math.PI);
+        }
+
+        // Function to convert degrees to radians
+        function degreesToRadians(degrees) {
+            return degrees * (Math.PI / 180);
+        }
+
+        // Example usage
+        const radians = Math.PI; // 180 degrees
+        const degrees = 180;
+
+        const convertedToDegrees = radiansToDegrees(radians);
+        const convertedToRadians = degreesToRadians(degrees);
+
+        document.write(radians + " radians is equal to " + convertedToDegrees + " degrees.<br>");
+        document.write(degrees + " degrees is equal to " + convertedToRadians + " radians.");
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function findNumbersAndSum() {
+            let numbers = [];
+            let sum = 0;
+            for (let i = 100; i <= 200; i++) {
+                if (i % 9 === 0) {
+                    numbers.push(i);
+                    sum += i;
+                }
+            }
+            return { numbers, sum };
+        }
+
+        const result = findNumbersAndSum();
+        document.write("Numbers divisible by 9 between 100 and 200: " + result.numbers.join(", ") + "<br>");
+        document.write("Sum: " + result.sum);
+    </script>
+</body>
+</html>
